@@ -1,0 +1,4 @@
+==== Simulink 模型与 MATLAB 解析解对比 ====
+一级稳摆: max|x_sim-x_lsim| = 7.03e-08 m, max|phi| 偏差 = 2.32e-07 rad, max|u| 偏差 = 3.21e-06 N
+一级位置阶跃: max|x 偏差| = 1.32e-07 m, max|phi| 偏差 = 4.24e-07 rad
+二级稳摆: max|th1 偏差| = 0.00344 deg, max|th2 偏差| = 7.4e-05 deg, max|u| 偏差 = 0.0407

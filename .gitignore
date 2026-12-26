@@ -1,0 +1,24 @@
+# MATLAB / Simulink
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+*.p
+*~
+*.slx.r*
+*.mdl.r*
+
+# 中间数据（体积大，可由脚本重新生成；日志 txt 与数据表 csv 已入库）
+*.mat
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
